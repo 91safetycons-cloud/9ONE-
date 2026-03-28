@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9one Health and Safety Consultancy | Malta</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; }
+        header { background: #004d40; color: #fff; padding: 2rem 0; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { margin: 10px 0 0; font-size: 1.2rem; }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+        section { margin-bottom: 2rem; }
+        h2 { color: #004d40; border-bottom: 2px solid #004d40; padding-bottom: 0.5rem; }
+        .services, .approach { display: flex; flex-wrap: wrap; gap: 1rem; }
+        .card { background: #f4f4f4; padding: 1.5rem; border-radius: 5px; flex: 1; min-width: 250px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card h3 { margin-top: 0; color: #00796b; }
+        footer { background: #333; color: #fff; text-align: center; padding: 1rem 0; margin-top: 2rem; }
+        .contact-btn { display: inline-block; background: #ff9800; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>9one Health and Safety Consultancy</h1>
+    <p>Expert OHS Solutions for Malta's Industrial, Construction & Waste Management Sectors</p>
+</header>
+
+<div class="container">
+    <section>
+        <h2>About Fleri Fleri, MBA</h2>
+        <p>Welcome to 9one Health and Safety Consultancy. Led by Fleri Fleri, an experienced Occupational Health and Safety professional and MBA graduate, we specialize in delivering robust OHS strategies tailored for high-risk industrial sectors. Based in San Pawl il-Baħar, Malta, we ensure your operations fully comply with the <strong>Health and Safety at Work Act (Chapter 646) of the Laws of Malta</strong>.</p>
+    </section>
+
+    <section>
+        <h2>Our Risk-Based Approach</h2>
+        <p>We take a comprehensive, risk-based approach to hazard evaluation by analyzing three core pillars:</p>
+        <div class="approach">
+            <div class="card">
+                <h3>Organisational Factors</h3>
+                <p>Safety culture, management systems, and operational procedures that drive compliance and efficiency.</p>
+            </div>
+            <div class="card">
+                <h3>Work Environmental Factors</h3>
+                <p>Site-specific hazards, equipment safety, and physical conditions in construction zones and waste facilities.</p>
+            </div>
+            <div class="card">
+                <h3>Individual Factors</h3>
+                <p>Human behavior, competence, training, and physiological aspects to ensure every worker returns home safely.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Industry Specializations</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Construction</h3>
+                <p>Navigating the complex dynamic hazards of building sites, from scaffolding and excavation to contractor management.</p>
+            </div>
+            <div class="card">
+                <h3>Waste Management</h3>
+                <p>Mitigating biological, chemical, and mechanical risks inherent in waste processing and recycling operations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="text-align: center;">
+        <h2>Ready to Secure Your Workplace?</h2>
+        <p>Contact us today to schedule a comprehensive site audit or risk assessment.</p>
+        <a href="mailto:contact@9oneconsultancy.com" class="contact-btn">Email Us</a>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 9one Health and Safety Consultancy. Based in Saint Paul's Bay, Malta.</p>
+</footer>
+
+</body>
+</html>
